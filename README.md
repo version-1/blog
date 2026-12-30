@@ -16,7 +16,8 @@ npm run build
 npm run serve
 ```
 
-ローカルでは `http://localhost:9000/blog/` で確認できます。
+ローカルでは `http://127.0.0.1:9000/blog/` で確認できます。
+`npm run develop` と `npm run serve` は [開発サーバーの脆弱性対策](docs/npm-audit-233.md) のため、同じ端末からの接続に限定しています。ポート転送や公開トンネルは使わないでください。
 
 ## 記事の生成
 

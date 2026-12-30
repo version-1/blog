@@ -26,9 +26,9 @@
     "clean": "gatsby clean",
     "build": "gatsby clean && gatsby build --prefix-paths",
     "build:inspect": "npm run clean && node --inspect-brk node_modules/.bin/gatsby build --prefix-paths",
-    "develop": "gatsby develop -H 0.0.0.0",
+    "develop": "gatsby develop -H 127.0.0.1",
     "develop:inspect": "npm run clean && node --inspect-brk --no-lazy node_modules/.bin/gatsby develop",
-    "serve": "gatsby serve --prefix-paths -H 0.0.0.0",
+    "serve": "gatsby serve --prefix-paths -H 127.0.0.1",
     "generate": "node scripts/post-generator/index.js",
     "format": "prettier --trailing-comma es5 --write \"{gatsby-*.{js,ts},src/**/*.{js,jsx,ts,tsx}}\" \"!src/gatsby-types.d.ts\"",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -64,6 +64,15 @@
     "typescript": "^5.9.3"
   },
   "overrides": {
+    "@ardatan/relay-compiler": {
+      "immutable": "3.8.4"
+    },
+    "@graphql-codegen/plugin-helpers": {
+      "lodash": "$lodash"
+    },
+    "external-editor": {
+      "tmp": "^0.2.6"
+    },
     "gatsby": {
       "path-to-regexp": "^0.1.13"
     },
